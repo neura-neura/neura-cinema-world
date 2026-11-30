@@ -6,13 +6,13 @@ A ready-to-edit **VRChat Windows PC world with Neura Cinema Player already integ
 
 ## Quick start
 
-1. Download `NeuraCinemaWorld-1.0.0-project.zip` from Releases and extract it.
+1. Download `NeuraCinemaWorld-1.0.1-project.zip` from Releases and extract it.
 2. Add the extracted folder to Unity Hub / VRChat Creator Companion. Open with **Unity2022.3.22f1** and let the official Package Resolver restore **VRChat Worlds SDK3.10.6**.
 3. Open `Assets/NeuraCinema/NeuraCinemaWorld.unity`. The room, screen, player, subtitle controls and fonts are connected.
 4. Prepare reachable video and subtitle URLs, then use **VRChat SDK > Build & Test**. Enable **Allow Untrusted URLs** in each viewer's VRChat client when required.
 5. To publish your own copy, sign in to the VRChat SDK and upload under your account. The scene deliberately has no original owner's upload blueprint.
 
-You can also import `NeuraCinemaWorld-1.0.0.unitypackage` into an existing compatible Worlds project and open the included world scene. Use the project ZIP for the exact tested project settings. To add only the player to a different world, use the separate player release instead.
+You can also import `NeuraCinemaWorld-1.0.1.unitypackage` into an existing compatible Worlds project and open the included world scene. Use the project ZIP for the exact tested project settings. To add only the player to a different world, use the separate player release instead.
 
 ## Included features
 
